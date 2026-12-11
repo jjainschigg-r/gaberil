@@ -1,0 +1,413 @@
+{
+  "version": "0.0.1",
+  "entries": [
+    {
+      "form": "amara",
+      "english": "love",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "amari",
+      "english": "to love",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "amiku",
+      "english": "friend",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "amikura",
+      "english": "friendship",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "bona",
+      "english": "good",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "cin",
+      "english": "five",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "High",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "darakuna",
+      "english": "root, mathematical solution",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Low",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "dobari",
+      "english": "therefore, consequently",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Medium",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "e",
+      "english": "is, equals",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "High",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "eli",
+      "english": "he, she, they (singular)",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "felu",
+      "english": "happy",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "felura",
+      "english": "happiness",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "hu",
+      "english": "the; possibly also it",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "High",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "ji",
+      "english": "resultant, this, or its",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Low",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "ka",
+      "english": "question particle",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "kobala",
+      "english": "count; to count",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "High",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "laxa",
+      "english": "grid, lattice",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Medium",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "libra",
+      "english": "book",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "lo",
+      "english": "of, in, or relating to",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Low",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "lumi",
+      "english": "light",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "mala",
+      "english": "bad",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "mentara",
+      "english": "thought",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "mentari",
+      "english": "to think",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "mi",
+      "english": "I, me",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "moku",
+      "english": "at, upon",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Medium",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "mundo",
+      "english": "world",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "na",
+      "english": "of",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "High",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "no",
+      "english": "not",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "nova",
+      "english": "new",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "nu",
+      "english": "we, us",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "parla",
+      "english": "speech, language",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "parlari",
+      "english": "to speak",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "puko",
+      "english": "number, quantity",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "High",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "ro",
+      "english": "and",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "High",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "sadixi",
+      "english": "discrete, successive",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Low",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "salura",
+      "english": "greeting, hello",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "savera",
+      "english": "knowledge",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "saveri",
+      "english": "to know",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "skriva",
+      "english": "writing",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "skrivari",
+      "english": "to write",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "soca",
+      "english": "solution",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Low",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "suk",
+      "english": "from, than",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Low",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "telagaze",
+      "english": "to sample, evaluate",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Medium",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "teli",
+      "english": "different, otherwise",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Low",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "ti",
+      "english": "you",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "tu",
+      "english": "true, actual; possibly a determiner",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Low",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "vah",
+      "english": "that, which",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Low",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "valure",
+      "english": "value, values",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "High",
+      "attestation": "G01",
+      "proposal": "0001"
+    },
+    {
+      "form": "veru",
+      "english": "true",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "veruna",
+      "english": "truth",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "vidi",
+      "english": "to see",
+      "form_origin": "constructed",
+      "meaning_origin": "constructed",
+      "proposal": "0001"
+    },
+    {
+      "form": "vu",
+      "english": "it, one, or you",
+      "form_origin": "attested",
+      "meaning_origin": "reconstructed",
+      "confidence": "Low",
+      "attestation": "G01",
+      "proposal": "0001"
+    }
+  ]
+}
